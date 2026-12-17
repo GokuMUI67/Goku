@@ -1,0 +1,176 @@
+/* ==========================================================================
+   Goku Encyclopedia — Print Styles
+   Clean wiki-style output for PDF/print
+   ========================================================================== */
+
+@media print {
+  /* Reset */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide non-print elements */
+  .nav,
+  .hero-scroll,
+  .theme-toggle,
+  .skip-link,
+  .btn,
+  .calculator,
+  .disclaimer,
+  .footer,
+  .gallery-item .placeholder,
+  .accordion-trigger .accordion-icon,
+  .tab-btn,
+  .h-timeline { display: none !important; }
+
+  /* Body */
+  body {
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #000 !important;
+    background: #fff !important;
+    min-height: auto;
+  }
+
+  /* Layout */
+  .container { max-width: 100%; padding: 0; }
+  .section { padding: 2rem 0; page-break-inside: avoid; }
+  .hero { min-height: auto; padding: 2rem 0; text-align: left; }
+  .hero::before { display: none; }
+
+  /* Typography */
+  h1 { font-size: 24pt; margin-bottom: 0.5rem; color: #000 !important; }
+  h2 { font-size: 18pt; margin-top: 2rem; margin-bottom: 1rem; color: #000 !important; border-bottom: 2px solid #ff6b00; padding-bottom: 0.5rem; }
+  h3 { font-size: 14pt; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #333 !important; }
+  h4 { font-size: 12pt; margin-top: 1rem; margin-bottom: 0.5rem; color: #333 !important; }
+  p { margin-bottom: 0.75rem; color: #000 !important; }
+  a { color: #000 !important; text-decoration: underline; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #666; }
+
+  /* Links - show URLs */
+  a[href^="#"]::after { content: ""; }
+
+  /* Hero */
+  .hero-title {
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+    color: #000 !important;
+    font-size: 28pt;
+  }
+  .hero-subtitle { font-size: 14pt; color: #333 !important; }
+  .hero-meta { color: #666 !important; }
+
+  /* Cards */
+  .card,
+  .stat-card,
+  .technique-card,
+  .family-card,
+  .trait-card,
+  .stepper-item,
+  .h-timeline-item {
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 1rem;
+  }
+
+  .card:hover,
+  .stat-card:hover,
+  .technique-card:hover { transform: none !important; }
+
+  /* Accordion - show all content */
+  .accordion { border: 1px solid #ddd !important; }
+  .accordion-content { max-height: none !important; padding: 0 1.5rem 1.5rem !important; display: block !important; }
+  .accordion-trigger { border-bottom: 1px solid #ddd; }
+  .accordion-trigger[aria-expanded="true"] { background: #fff3e8 !important; }
+
+  /* Tables */
+  .table-wrapper { border: 1px solid #ddd !important; overflow: visible !important; }
+  .table { font-size: 9pt; }
+  .table th,
+  .table td { padding: 0.5rem 0.75rem; border: 1px solid #ddd !important; }
+  .table th { background: #f5f0e8 !important; color: #000 !important; }
+
+  /* Timeline */
+  .timeline::before { background: #ff6b00 !important; }
+  .timeline-item::before { background: #ff6b00 !important; border-color: #fff !important; box-shadow: 0 0 0 3px #ff6b00 !important; }
+
+  /* Stepper */
+  .stepper-number { background: #ff6b00 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .stepper-multiplier { background: #ff6b00 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Stat cards */
+  .stat-card-multiplier { color: #ff6b00 !important; }
+  .stat-item { background: #f5f0e8 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .calculator-result-value { color: #ff6b00 !important; }
+
+  /* Badges */
+  .badge { border: 1px solid currentColor !important; background: transparent !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .badge-primary { color: #ff6b00 !important; }
+  .badge-cyan { color: #0099cc !important; }
+  .badge-multiplier { background: #ff6b00 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Placeholders - hide in print */
+  .placeholder { display: none !important; }
+
+  /* Gallery - show as list */
+  .gallery-grid { display: block; }
+  .gallery-item { display: block; margin-bottom: 1.5rem; page-break-inside: avoid; break-inside: avoid; }
+  .gallery-image { display: none; }
+  .gallery-caption { border: none; padding: 0; font-weight: 700; margin-top: 0.5rem; }
+
+  /* Disclaimer - show but muted */
+  .disclaimer { display: block !important; background: #fff3e8 !important; border: 1px solid #ff6b00 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 9pt; }
+
+  /* Footer */
+  .footer { display: none !important; }
+
+  /* Page breaks */
+  .section { page-break-before: auto; }
+  h2 { page-break-before: auto; page-break-after: avoid; }
+  .card, .stat-card, .technique-card { page-break-inside: avoid; break-inside: avoid; }
+
+  /* Colors */
+  :root {
+    --bg: #fff !important;
+    --fg: #000 !important;
+    --fg-muted: #666 !important;
+    --accent: #ff6b00 !important;
+    --accent-soft: #fff3e8 !important;
+    --card: #fff !important;
+    --border: #ddd !important;
+    --placeholder-bg: #f5f0e8 !important;
+  }
+
+  /* Ensure text is black */
+  .text-muted { color: #666 !important; }
+  .text-accent { color: #ff6b00 !important; }
+  .text-cyan { color: #0099cc !important; }
+
+  /* Hero placeholder */
+  .hero-placeholder { display: none !important; }
+}
+
+/* Page size for PDF */
+@page {
+  margin: 2cm;
+  size: A4;
+}
+
+@page :first {
+  margin-top: 3cm;
+}
+
+/* Avoid widows/orphans */
+p, li, .card, .stat-card, .technique-card {
+  widows: 3;
+  orphans: 3;
+}
+
+/* Force landscape for wide tables */
+@media print and (max-width: 210mm) {
+  .table-wrapper { overflow: visible !important; }
+}

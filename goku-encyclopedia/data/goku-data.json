@@ -1,0 +1,300 @@
+{
+  "site": {
+    "title": "Goku Encyclopedia",
+    "tagline": "The Saiyan raised on Earth: Dragon Ball's hero",
+    "creator": "Akira Toriyama",
+    "franchise": "Dragon Ball"
+  },
+  "home": {
+    "hero": {
+      "title": "GOKU",
+      "subtitle": "The Saiyan raised on Earth: Dragon Ball's hero",
+      "meta": "Created by Akira Toriyama | Dragon Ball franchise"
+    },
+    "intro": {
+      "title": "Who Is Goku?",
+      "content": "Born Kakarot, a Saiyan warrior from Planet Vegeta, sent to Earth as a baby. A head injury in infancy erased his mission to conquer Earth; Grandpa Gohan raised him as \"Son Goku\". Trained under Master Roshi and later under the god Whis, and he never stops seeking stronger opponents. Debuted in Akira Toriyama's Dragon Ball manga (1984), loosely inspired by Sun Wukong from Journey to the West. Voiced by Masako Nozawa in Japanese (since the 1980s) and Sean Schemmel in the Funimation English dub."
+    },
+    "legacy": {
+      "title": "Legacy and Impact",
+      "points": [
+        "One of anime's most recognisable characters; shaped modern shonen hero archetypes.",
+        "Spawned a global franchise: manga, anime, films, games and merchandise.",
+        "Themes: self-improvement, perseverance, friendship and protecting others.",
+        "Still expanding with new series and films."
+      ]
+    }
+  },
+  "biography": {
+    "origin": {
+      "title": "Origin Story",
+      "content": "Born Kakarot on Planet Vegeta, Goku was sent to Earth as an infant with the mission to conquer the planet. A head injury in early childhood erased his violent programming, and he was found and raised by Grandpa Gohan, who named him Son Goku. Growing up in the mountains, he developed a pure heart and a love for martial arts. His journey began when he met Bulma and set out to find the Dragon Balls, leading to training under Master Roshi, where he learned the Kamehameha and the foundations of his fighting style."
+    },
+    "personality": {
+      "title": "Personality",
+      "traits": [
+        "Pure-hearted, cheerful and simple-minded",
+        "Loves fighting, training and food",
+        "Respects strong rivals, even former enemies",
+        "Often puts the training before family duties"
+      ]
+    },
+    "family": {
+      "title": "Family & Relationships",
+      "members": [
+        { "role": "Wife", "name": "Chi-Chi" },
+        { "role": "Eldest Son", "name": "Gohan" },
+        { "role": "Youngest Son", "name": "Goten" },
+        { "role": "Granddaughter", "name": "Pan" },
+        { "role": "Father", "name": "Bardock" },
+        { "role": "Brother", "name": "Raditz" },
+        { "role": "Rival & Friend", "name": "Vegeta" }
+      ]
+    }
+  },
+  "techniques": {
+    "items": [
+      {
+        "name": "Kamehameha",
+        "description": "His iconic energy wave, learned from Master Roshi. Goku's signature attack, fired by cupping hands at the side and thrusting forward to release a massive beam of ki.",
+        "learnedFrom": "Master Roshi",
+        "firstUsed": "Dragon Ball (vs. Master Roshi as Jackie Chun)"
+      },
+      {
+        "name": "Instant Transmission",
+        "description": "Teleports to any location by locking onto a ki signature. Learned on Planet Yardrat after the Frieza saga. Allows instantaneous travel across galaxies.",
+        "learnedFrom": "Yardratans",
+        "firstUsed": "Cell Saga (return to Earth)"
+      },
+      {
+        "name": "Spirit Bomb (Genki Dama)",
+        "description": "Gathers energy from living things — plants, animals, people, even entire planets — into one massive sphere. Requires pure heart to wield. Can take minutes to charge.",
+        "learnedFrom": "King Kai",
+        "firstUsed": "Frieza Saga (vs. Frieza on Namek)"
+      },
+      {
+        "name": "Kaio-ken",
+        "description": "A technique that multiplies the user's power and speed for a short burst, at great strain to the body. Can be stacked (x2, x3, up to x20), but higher multiples risk severe damage.",
+        "learnedFrom": "King Kai",
+        "firstUsed": "Saiyan Saga (vs. Nappa & Vegeta)"
+      },
+      {
+        "name": "Ki Sensing & Flight",
+        "description": "Core skills of the series' martial artists. Goku can detect and measure ki signatures across vast distances, and fly at supersonic speeds by manipulating his ki.",
+        "learnedFrom": "Master Roshi / Self-taught",
+        "firstUsed": "Early Dragon Ball"
+      },
+      {
+        "name": "Dragon Fist",
+        "description": "A powerful punch that manifests a golden dragon of ki, devastating the target. Used in several movies and Dragon Ball GT.",
+        "learnedFrom": "Self-developed",
+        "firstUsed": "Movie: Dragon Ball Z: Wrath of the Dragon"
+      }
+    ]
+  },
+  "transformations": {
+    "forms": [
+      {
+        "id": "base",
+        "name": "Base Form",
+        "multiplier": "1×",
+        "description": "Goku's natural state. Base power level: 3,000,000 (anchor for scaling).",
+        "appearance": "Black hair, black eyes, standard gi",
+        "firstAppearance": "Dragon Ball (beginning)"
+      },
+      {
+        "id": "super-saiyan",
+        "name": "Super Saiyan",
+        "multiplier": "50×",
+        "description": "First reached against Frieza on Namek: golden hair, teal eyes, huge power boost. The legendary form awakened by rage.",
+        "appearance": "Spiky golden hair, teal eyes, golden aura",
+        "firstAppearance": "Frieza Saga (Episode 95 / Chapter 317)"
+      },
+      {
+        "id": "super-saiyan-2",
+        "name": "Super Saiyan 2",
+        "multiplier": "100×",
+        "description": "2× Super Saiyan 1. Electricity crackles in the aura. First achieved by Gohan vs. Cell; Goku later mastered it in Other World.",
+        "appearance": "Spikier hair, lightning in aura",
+        "firstAppearance": "Cell Saga (Gohan); Buu Saga (Goku)"
+      },
+      {
+        "id": "super-saiyan-3",
+        "name": "Super Saiyan 3",
+        "multiplier": "400×",
+        "description": "4× SS2. Long flowing hair, no eyebrows, heavy energy drain and stamina limits. Used sparingly due to toll on living body.",
+        "appearance": "Waist-length gold hair, no eyebrows, intense aura",
+        "firstAppearance": "Buu Saga (vs. Majin Buu)"
+      },
+      {
+        "id": "super-saiyan-god",
+        "name": "Super Saiyan God",
+        "multiplier": "~60,000×",
+        "description": "Godly ki attained through ritual of five pure-hearted Saiyans. Red hair, slimmer physique, minimal ki leakage, self-healing. Clash with Beerus threatened the universe.",
+        "appearance": "Crimson hair and eyes, leaner build, fire-like aura",
+        "firstAppearance": "Battle of Gods (Movie / Dragon Ball Super Episode 1)"
+      },
+      {
+        "id": "super-saiyan-blue",
+        "name": "Super Saiyan Blue",
+        "multiplier": "~3,000,000×",
+        "description": "Super Saiyan God combined with Super Saiyan (50×). Blue hair, complete ki control. The standard \"god form\" for most of Dragon Ball Super.",
+        "appearance": "Spiky blue hair, blue eyes, calm blue aura",
+        "firstAppearance": "Resurrection 'F' (Movie / Dragon Ball Super Episode 23)"
+      },
+      {
+        "id": "ssb-kaioken-x20",
+        "name": "SSB Kaio-ken x20",
+        "multiplier": "~60,000,000×",
+        "description": "20× Super Saiyan Blue. Pushes past time-skip limits against Hit. Extreme strain; can only be maintained briefly.",
+        "appearance": "Blue aura with red Kaio-ken overlay, intense pressure",
+        "firstAppearance": "Dragon Ball Super Episode 39 (vs. Hit)"
+      },
+      {
+        "id": "ultra-instinct-omen",
+        "name": "Ultra Instinct (Omen)",
+        "multiplier": "~3,000,000,000×",
+        "description": "50× SSB Kaio-ken x20. A mushin-like state where the body reacts on its own without conscious thought. Shook the World of Void. Silver hair, intense heat aura.",
+        "appearance": "Silver/white hair, silver eyes, heat-haze aura",
+        "firstAppearance": "Tournament of Power (Episode 110)"
+      },
+      {
+        "id": "mastered-ultra-instinct",
+        "name": "Mastered Ultra Instinct",
+        "multiplier": "~45,000,000,000×",
+        "description": "15× UI Omen. Automatic defence and attack at angel-tier level. The peak form in the series so far. Complete mastery of Ultra Instinct.",
+        "appearance": "Silver hair, defined silver eyes, stable divine aura",
+        "firstAppearance": "Tournament of Power (Episode 129, vs. Jiren)"
+      }
+    ]
+  },
+  "powerScaling": {
+    "basePowerLevel": 3000000,
+    "note": "All multipliers are relative to base Goku (3,000,000). Based on Pokeverse X's \"How Strong is Goku? All Forms\" — estimates, not official stats.",
+    "forms": [
+      {
+        "id": "super-saiyan",
+        "name": "Super Saiyan 1",
+        "multiplier": "50×",
+        "destruction": "Solar system level or higher",
+        "speed": "Near light speed",
+        "lifting": "2,865,000 tons (about three 1-million-ton cranes)",
+        "notes": "First used against Frieza"
+      },
+      {
+        "id": "super-saiyan-2",
+        "name": "Super Saiyan 2",
+        "multiplier": "100×",
+        "destruction": "Galaxy-buster limits",
+        "speed": "Faster than light",
+        "lifting": "5,730,000 tons (about six cranes)",
+        "notes": "2× Super Saiyan 1"
+      },
+      {
+        "id": "super-saiyan-3",
+        "name": "Super Saiyan 3",
+        "multiplier": "400×",
+        "destruction": "Multi-galaxy level",
+        "speed": "10× light speed or much faster",
+        "lifting": "~23-24 million tons (two Three Gorges Dams)",
+        "notes": "4× SS2; heavy energy drain and stamina limits"
+      },
+      {
+        "id": "super-saiyan-god",
+        "name": "Super Saiyan God",
+        "multiplier": "~60,000×",
+        "destruction": "Clash with Beerus threatens the universe",
+        "speed": "~10 million × light speed",
+        "lifting": "3,438,000,000 tons (~59 Great Walls of China)",
+        "notes": "Minimal ki leakage, self-healing; up to 100,000× with strong ki control"
+      },
+      {
+        "id": "super-saiyan-blue",
+        "name": "Super Saiyan Blue",
+        "multiplier": "~3,000,000×",
+        "destruction": "Universal+",
+        "speed": "Up to 10 trillion × light speed",
+        "lifting": "171,900,000,000 tons (~2,963 Great Walls of China)",
+        "notes": "SSG combined with Super Saiyan (50×)"
+      },
+      {
+        "id": "ssb-kaioken-x20",
+        "name": "SSB Kaio-ken x20",
+        "multiplier": "~60,000,000×",
+        "destruction": "High universal / low multiversal",
+        "speed": "Higher-dimensional tier",
+        "lifting": "8,595 trillion tons",
+        "notes": "Pushes past time-skip limits against Hit"
+      },
+      {
+        "id": "ultra-instinct-omen",
+        "name": "Ultra Instinct (Omen)",
+        "multiplier": "~3,000,000,000×",
+        "destruction": "Multiversal",
+        "speed": "Higher-dimensional tier",
+        "lifting": "Not specified",
+        "notes": "50× SSB Kaio-ken x20; body reacts on its own; shook the World of Void"
+      },
+      {
+        "id": "mastered-ultra-instinct",
+        "name": "Mastered Ultra Instinct",
+        "multiplier": "~45,000,000,000×",
+        "destruction": "High multiversal",
+        "speed": "Higher-dimensional tier (angel-tier)",
+        "lifting": "~6,446 trillion tons",
+        "notes": "15× UI Omen; automatic defence and attack at angel-tier level; peak form"
+      }
+    ],
+    "disclaimer": "Estimates, not stated facts: the God, Blue, Kaio-ken and Ultra Instinct multipliers, the speeds and every lifting figure are the video creator's own scaling. The 50×, 2× and 4× Super Saiyan steps are a widely used guidebook and fan convention, not numbers stated in the story. Lifting figures for Kaio-ken x20 and Mastered UI break the pattern used earlier. Not covered: base Goku, plain Kaio-ken, Super Saiyan 4 and Ultra Ego."
+  },
+  "battles": {
+    "arcs": [
+      {
+        "name": "Saiyan Saga",
+        "saga": "Dragon Ball Z",
+        "description": "First meeting with Raditz (his brother) and Vegeta. Goku sacrifices himself to defeat Raditz. Trains in Other World under King Kai. Returns to fight Nappa and Vegeta — who later becomes an ally.",
+        "keyMoment": "Goku vs. Vegeta (first battle); Kaio-ken x3/x4 debut"
+      },
+      {
+        "name": "Frieza Saga",
+        "saga": "Dragon Ball Z",
+        "description": "Journey to Namek for the Dragon Balls. Battles the Ginyu Force. Final confrontation with Frieza, where Goku becomes the first Super Saiyan in over a millennium after Krillin's death.",
+        "keyMoment": "First Super Saiyan transformation; \"I am the hope of the universe...\""
+      },
+      {
+        "name": "Cell Saga",
+        "saga": "Dragon Ball Z",
+        "description": "Androids and Cell threaten Earth. Goku trains in the Hyperbolic Time Chamber. Sacrifices himself by teleporting self-destructing Cell away. Gohan later defeats Cell with Father-Son Kamehameha.",
+        "keyMoment": "Instant Transmission + Kamehameha; Goku's sacrifice; Gohan's SS2 awakening"
+      },
+      {
+        "name": "Buu Saga",
+        "saga": "Dragon Ball Z",
+        "description": "Majin Buu awakens. Goku achieves Super Saiyan 3. Fuses with Vegeta (Vegito). Ultimate victory with Spirit Bomb powered by Earth's people. Goku meets Uub (Buu's reincarnation) at the end.",
+        "keyMoment": "SS3 debut; Fusion (Vegito/Gogeta); Universal Spirit Bomb"
+      },
+      {
+        "name": "Dragon Ball Super",
+        "saga": "Dragon Ball Super",
+        "description": "Beerus the Destroyer arrives. Tournament of Power. Goku attains Super Saiyan God, Blue, Ultra Instinct. Faces Zamasu/Goku Black. The multiverse hangs in the balance.",
+        "keyMoment": "SSG ritual; Tournament of Power; MUI vs. Jiren; Broly movie"
+      }
+    ]
+  },
+  "gallery": {
+    "categories": [
+      { "id": "base", "name": "Base Form", "placeholder": "Goku in his classic orange gi" },
+      { "id": "super-saiyan", "name": "Super Saiyan", "placeholder": "Golden-haired Super Saiyan" },
+      { "id": "super-saiyan-2", "name": "Super Saiyan 2", "placeholder": "SS2 with lightning aura" },
+      { "id": "super-saiyan-3", "name": "Super Saiyan 3", "placeholder": "Long-haired SS3" },
+      { "id": "super-saiyan-god", "name": "Super Saiyan God", "placeholder": "Red-haired God form" },
+      { "id": "super-saiyan-blue", "name": "Super Saiyan Blue", "placeholder": "Blue-haired SSB" },
+      { "id": "ultra-instinct-omen", "name": "Ultra Instinct Omen", "placeholder": "Silver-haired UI Omen" },
+      { "id": "mastered-ultra-instinct", "name": "Mastered Ultra Instinct", "placeholder": "Mastered UI (angel-tier)" },
+      { "id": "techniques", "name": "Techniques", "placeholder": "Kamehameha, Spirit Bomb, Instant Transmission" },
+      { "id": "battles", "name": "Iconic Battles", "placeholder": "Vs. Frieza, Cell, Buu, Jiren, Broly" },
+      { "id": "family", "name": "Family & Friends", "placeholder": "Chi-Chi, Gohan, Goten, Vegeta, Piccolo" },
+      { "id": "misc", "name": "Other", "placeholder": "Child Goku, GT, merchandise, fan art" }
+    ]
+  }
+}
